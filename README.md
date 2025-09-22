@@ -45,7 +45,7 @@ git clone https://github.com/tuusuario/ruinas-de-orion.git
 pip install pygame
 
 python src/main.py
-```
+
 ruinas-de-orion/
 │
 ├─ assets/          # Sprites, sonidos, imágenes de armas y enemigos 🎨🎵
@@ -54,4 +54,5 @@ ruinas-de-orion/
 ├─ README.md        # Este archivo 📄
 ├─ requirements.txt # pygame y otras librerías 📦
 └─ .gitignore       # Para ignorar archivos innecesarios 🚫
+```
 ¡Disfruta explorando las Ruinas de Orión! 🌌👽🔫
